@@ -1,0 +1,2 @@
+# No external packages needed - triage.py uses only Python standard library
+# Python 3.10+
